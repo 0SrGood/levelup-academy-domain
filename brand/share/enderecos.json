@@ -2,7 +2,8 @@
   "principal": {
     "titulo": "Level Up | Jogue as criações da comunidade",
     "descricao": "Descubra jogos criados pela comunidade Level Up. Explore novos mundos, encontre seus favoritos e venha jogar.",
-    "alt": "Logo Level Up, controle azul com botões coral e a chamada Bora jogar? sobre fundo azul."
+    "alt": "Mascote Nivo da Level Up ao lado de um controle de videogame, com a chamada Bora jogar?",
+    "imagem": "jogos-v1.jpg"
   },
   "curso": {
     "titulo": "Curso Level Up | Aprenda a criar jogos",
