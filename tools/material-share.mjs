@@ -1,6 +1,6 @@
 // Prévia HTML estática: funciona para robôs de mensagens que não executam JavaScript.
 import fs from 'node:fs/promises';import path from 'node:path';import {pathToFileURL} from 'node:url';import {createHash} from 'node:crypto';
-const API="https://fguqnhjvfvneipaqnoce.supabase.co/functions/v1/academy",KEY="sb_publishable_UCl41rKzbb90quPWEfyfng_Y4LPvMXn",SITE='https://levelup.app.br/';
+const API="https://fguqnhjvfvneipaqnoce.supabase.co/functions/v1/academy",KEY="sb_publishable_UCl41rKzbb90quPWEfyfng_Y4LPvMXn",SITE='https://0srgood.github.io/levelup-academy-web/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function previewHtml(material,image,site=SITE){
  const url=new URL('materiais/'+material.id+'/?v=2',site).href,target='../../?material='+encodeURIComponent(material.id);
@@ -13,7 +13,7 @@ export function previewHtml(material,image,site=SITE){
 <meta http-equiv="refresh" content="0;url=${esc(target)}"><script>location.replace(${JSON.stringify(target)})</script></head><body><h1>${esc(title)}</h1><p>${esc(description)}</p><a href="${esc(target)}">Entrar para abrir o material</a></body></html>`;
 }
 export async function run(site,key=KEY,api=API){
- const response=await fetch(api+'/platform',{method:'POST',headers:{apikey:key,Authorization:'Bearer '+key,Origin:'https://levelup.app.br','Content-Type':'application/json'},body:JSON.stringify({action:'material-previews'})});
+ const response=await fetch(api+'/platform',{method:'POST',headers:{apikey:key,Authorization:'Bearer '+key,Origin:'https://0srgood.github.io','Content-Type':'application/json'},body:JSON.stringify({action:'material-previews'})});
  if(!response.ok)throw Error('Prévias dos materiais: '+response.status);const {materials}=await response.json();if(!Array.isArray(materials))throw Error('Catálogo de prévias inválido');
  const root=path.join(site,'materiais');await fs.mkdir(root,{recursive:true});let total=0;
  for(const material of materials){

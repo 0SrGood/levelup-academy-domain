@@ -42,7 +42,7 @@ Recortes podem herdar a cor do negativo. Não use vermelho de depuração. Compo
 
 No editor, Prepare a textura converte a cópia de publicação numa malha com PNG. Modele e confira o encaixe antes dessa etapa. O PNG tem seis vistas; mantenha as ilhas alinhadas e não pinte guias na textura final. PNG transparente deixa partes da malha transparentes, não recorta geometria. Não invente textura, asset ID ou dados de malha. O editor importa imagens e permite pintar no 3D ou PNG; botão direito orbita, roda aproxima e dois dedos fazem o gesto de câmera. Ctrl+Z/Ctrl+Shift+Z desfazem/refazem pintura ou modelagem conforme a aba.
 
-Limites atuais de publicação: 4000 triângulos, preferir até 2000, até 24 peças finais; texturas simples 512, médias 1024, máximo 2048. Confira também os limites reais do contexto. Não crie peças invisíveis em duplicidade nem loops por peça. Detalhe precisa melhorar a silhueta ou leitura; não multiplique peças apenas para atingir uma contagem.
+Limites atuais de publicação: 10.000 triângulos, até 24 peças finais; texturas simples 512, médias 1024, máximo 2048. Confira também os limites reais do contexto. Não crie peças invisíveis em duplicidade nem loops por peça. Detalhe precisa melhorar a silhueta ou leitura; não multiplique peças apenas para atingir uma contagem.
 
 ## Entrega por arquivo gratuito e MCP
 
@@ -51,3 +51,5 @@ Ambos usam o mesmo contrato de operações: create, update, negate, union, inter
 Ao criar uma peça, use parent=accessoryId, ref próprio, vetores numéricos completos e dimensões válidas. WeldConstraint usa Part0=Handle e Part1=peça final com Enabled=true. Se criar uma Accessory nova, crie também seu Handle e o Attachment da categoria. Não remova o item atual para esconder um erro de encaixe.
 
 Antes de responder: verificar IDs e referências, nome/parent do Handle, nome e frame do Attachment, rig intacto, soldas com IDs finais, tamanhos >=0.05, negativos consumidos, cores dos recortes, silhueta e orçamento. Explicar como vestir, andar, girar e testar o item. Não dizer que executou ou mediu algo quando só gerou JSON.
+
+Para cabelo, ler integralmente [Cabelos modelados](references/cabelos-modelados.md). Não usar peças arredondadas prontas nem calota com placas.

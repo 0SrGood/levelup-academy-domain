@@ -19,25 +19,14 @@ Por isso, **não piore a forma para economizar triângulos** e não escreva avis
 
 | Item | Limite |
 |---|---|
-| Triângulos | 10.000 (a engine simplifica acima disso) |
+| Triângulos | 10.000 (conferir a forma após simplificar) |
 | Peças antes de preparar a textura | 24 |
 | Textura PNG (6 vistas) | Normal (célula 256); máximo 2048 px no lado maior |
 | Caixa do item | dentro da caixa do ponto (a validação mostra) |
 
-## Peças arredondadas (round_part)
+## Geometria editável
 
-Para não fazer tudo com cantos retos, use `round_part` com `shape`:
-
-| shape | Para que serve |
-|---|---|
-| cubo-chanfrado, cubo-arredondado, cubo-suave, cubo-quinas | blocos com borda suave (fivelas, caixas, pontes de óculos, botões) |
-| cilindro-arredondado, coluna | hastes, alças, pernas de óculos, pinos |
-| tubo, tubo-fino | canos, anéis grossos, chaminés de chapéu |
-| aro, aro-fino | argolas, brincos, lentes redondas, auréolas |
-| moldura (aro quadrado) | armação de óculos quadrada com cantos redondos (achate a altura e gire 90° em X), molduras |
-| prisma | orelhas, pontas, bicos, telhadinhos |
-
-As peças arredondadas não entram em union/negate: posicione, gire, escale e solde ao Handle.
+O menu de peças arredondadas foi removido. Não recomendar round_part para novas criações. Arquivos antigos continuam compatíveis. Use primitivas e CSG conforme levelup-detalhamento; para cabelo, leia o tutorial cabelos-modelados.md de levelup-acessorios. Para cabelo, usar hair_style e volumes contínuos; não repetir elipsoides como mechas. Ball de Part é esférica e Size desigual não vira elipsoide.
 
 ## Regras
 
@@ -51,6 +40,6 @@ As peças arredondadas não entram em union/negate: posicione, gire, escale e so
 
 ## Ao terminar (escreva no resumo)
 
-- Peças usadas (inclusive as arredondadas) e o que ficou para pintar.
+- Peças e grupos CSG usados e o que ficou para pintar.
 - Que a textura é preparada ao aplicar (accessory_texture) e que o usuário pode pintar por cima.
 - Próximos passos: conferir as 6 vistas → Validar → Testar andando → Publicar.

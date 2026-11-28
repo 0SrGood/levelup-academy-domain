@@ -3,8 +3,8 @@
 // Uso no site publicado: node tools/jogos-share.mjs <pasta do site>.
 // Gasto: 1 consulta da lista por vez; a miniatura só é baixada quando é nova ou mudou.
 import fs from 'node:fs/promises';import {gamePage,cataloguePage} from './game-public-layout.mjs';import path from 'node:path';import {pathToFileURL} from 'node:url';
-const API="https://fguqnhjvfvneipaqnoce.supabase.co/functions/v1/academy",SITE='https://levelup.app.br/',KEY="sb_publishable_UCl41rKzbb90quPWEfyfng_Y4LPvMXn";
-const ORIGIN='https://levelup.app.br';
+const API="https://fguqnhjvfvneipaqnoce.supabase.co/functions/v1/academy",SITE='https://0srgood.github.io/levelup-academy-web/',KEY="sb_publishable_UCl41rKzbb90quPWEfyfng_Y4LPvMXn";
+const ORIGIN='https://0srgood.github.io';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const headers=key=>({apikey:key,Authorization:'Bearer '+key,Origin:ORIGIN});
 export {gamePage,cataloguePage};

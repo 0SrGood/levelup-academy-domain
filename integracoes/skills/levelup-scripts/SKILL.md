@@ -40,3 +40,5 @@ Leia [consultas espaciais](references/consultas-espaciais.md) antes de criar det
 ## Editor e diagnóstico
 
 Leia [edição, colagem e análise](references/editor-scripts.md) ao orientar a correção de código. A análise de sintaxe usa o compilador Luau sem executar a resposta. Os avisos de nomes/inicialização são básicos, não um analisador completo de tipos. Nunca substituir testes em Jogar por uma mensagem de sintaxe válida.
+
+Para câmera ou ScrollingFrame: [Câmera e rolagem](references/camera-rolagem.md), com receitas reais de LocalScript.
