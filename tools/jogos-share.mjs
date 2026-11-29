@@ -33,6 +33,13 @@ export async function run(site,key=KEY,api=API){
  const discovery=path.join(site,'descobrir');await fs.mkdir(discovery,{recursive:true});
  await fs.writeFile(path.join(discovery,'index.html'),cataloguePage(published,SITE));
  await fs.writeFile(path.join(site,'sitemap-jogos.xml'),gameSitemap(published));
+ // página inicial: os jogos mais jogados como links de texto, para o Google achar e entender cada jogo
+ const home=path.join(site,'index.html');let page='';try{page=await fs.readFile(home,'utf8')}catch{}
+ if(page.includes('<!--jogos-->')&&page.includes('<!--/jogos-->')){
+  const list=popular.slice(0,24).map(g=>'<li><a href="'+esc(SITE+'jogos/'+g.id.replace(/-/g,'')+'/')+'">'+esc(g.title)+'</a> · por '+esc(g.author||'comunidade Level Up')+'</li>').join('');
+  const next=page.replace(/<!--jogos-->[\s\S]*?<!--\/jogos-->/,'<!--jogos-->'+(list?'<h2>Jogos para jogar agora</h2><ul>'+list+'</ul>':'')+'<!--/jogos-->');
+  if(next!==page)await fs.writeFile(home,next);
+ }
  return published.length;
 }
 if(import.meta.url===pathToFileURL(process.argv[1]||'').href){const n=await run(process.argv[2]||'.');console.log(`Páginas de compartilhar: ${n} jogo(s).`)}
