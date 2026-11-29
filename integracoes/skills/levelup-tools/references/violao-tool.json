@@ -2158,6 +2158,110 @@
           }
         },
         {
+          "op": "union",
+          "ref": "uniao_1",
+          "name": "Violão modelado (Wood)",
+          "ids": [
+            "dorso",
+            "escala"
+          ]
+        },
+        {
+          "op": "update",
+          "id": "uniao_1",
+          "props": {
+            "Anchored": false,
+            "CanCollide": false,
+            "CanTouch": false
+          }
+        },
+        {
+          "op": "union",
+          "ref": "uniao_2",
+          "name": "Violão modelado (SmoothPlastic)",
+          "ids": [
+            "rastilho",
+            "pestana"
+          ]
+        },
+        {
+          "op": "update",
+          "id": "uniao_2",
+          "props": {
+            "Anchored": false,
+            "CanCollide": false,
+            "CanTouch": false
+          }
+        },
+        {
+          "op": "union",
+          "ref": "uniao_3",
+          "name": "Violão modelado (Metal)",
+          "ids": [
+            "corda0",
+            "corda1",
+            "corda2",
+            "corda3",
+            "corda4",
+            "corda5",
+            "traste0",
+            "traste1",
+            "traste2",
+            "traste3",
+            "traste4",
+            "traste5",
+            "traste6",
+            "traste7",
+            "traste8",
+            "traste9"
+          ]
+        },
+        {
+          "op": "update",
+          "id": "uniao_3",
+          "props": {
+            "Anchored": false,
+            "CanCollide": false,
+            "CanTouch": false
+          }
+        },
+        {
+          "op": "create",
+          "ref": "solda_uniao_1",
+          "cls": "WeldConstraint",
+          "name": "Solda uniao_1",
+          "parent": "handle",
+          "props": {
+            "Part0": "handle",
+            "Part1": "uniao_1",
+            "Enabled": true
+          }
+        },
+        {
+          "op": "create",
+          "ref": "solda_uniao_2",
+          "cls": "WeldConstraint",
+          "name": "Solda uniao_2",
+          "parent": "handle",
+          "props": {
+            "Part0": "handle",
+            "Part1": "uniao_2",
+            "Enabled": true
+          }
+        },
+        {
+          "op": "create",
+          "ref": "solda_uniao_3",
+          "cls": "WeldConstraint",
+          "name": "Solda uniao_3",
+          "parent": "handle",
+          "props": {
+            "Part0": "handle",
+            "Part1": "uniao_3",
+            "Enabled": true
+          }
+        },
+        {
           "op": "create",
           "cls": "WeldConstraint",
           "ref": "fixar_caixa",
@@ -2178,30 +2282,6 @@
           "props": {
             "Part0": "handle",
             "Part1": "tampo",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_dorso",
-          "name": "Fixação dorso",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "dorso",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_escala",
-          "name": "Fixação escala",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "escala",
             "Enabled": true
           }
         },
@@ -2238,222 +2318,6 @@
           "props": {
             "Part0": "handle",
             "Part1": "ponte",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_rastilho",
-          "name": "Fixação rastilho",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "rastilho",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_pestana",
-          "name": "Fixação pestana",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "pestana",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_corda0",
-          "name": "Fixação corda0",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "corda0",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_corda1",
-          "name": "Fixação corda1",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "corda1",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_corda2",
-          "name": "Fixação corda2",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "corda2",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_corda3",
-          "name": "Fixação corda3",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "corda3",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_corda4",
-          "name": "Fixação corda4",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "corda4",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_corda5",
-          "name": "Fixação corda5",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "corda5",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste0",
-          "name": "Fixação traste0",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste0",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste1",
-          "name": "Fixação traste1",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste1",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste2",
-          "name": "Fixação traste2",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste2",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste3",
-          "name": "Fixação traste3",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste3",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste4",
-          "name": "Fixação traste4",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste4",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste5",
-          "name": "Fixação traste5",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste5",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste6",
-          "name": "Fixação traste6",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste6",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste7",
-          "name": "Fixação traste7",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste7",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste8",
-          "name": "Fixação traste8",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste8",
-            "Enabled": true
-          }
-        },
-        {
-          "op": "create",
-          "cls": "WeldConstraint",
-          "ref": "fixar_traste9",
-          "name": "Fixação traste9",
-          "parent": "handle",
-          "props": {
-            "Part0": "handle",
-            "Part1": "traste9",
             "Enabled": true
           }
         },

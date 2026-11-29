@@ -14,7 +14,8 @@ Nunca entregue uma pilha de blocos. Pense em cada etapa e escreva o campo `plan`
 3. **Cada componente sozinho, em um Model próprio**: volume positivo → cortadores (ponta, chanfro, entalhe, furo, curva) → `negate` → `union` → camadas de detalhe (faixas, frisos, anéis, gemas). A etapa de corte não é opcional.
 4. **Montagem**: coloque cada componente na posição final, encostado no vizinho, na escala certa.
 5. **Função**: objeto de mão vira Tool (levelup-tools): Handle, peças soltas da física e soldadas ao Handle por último.
-6. **Revisão**: confira contra `craftBrief.qualityBar` do contexto. Armas: 28+ peças, 4+ cortadores, 2+ unions, 5+ cores, 2+ formas além de Block.
+6. **Unir no fim (obrigatório)**: cada componente termina como UMA `UnionOperation` com todas as peças dele, inclusive faixas, frisos e enfeites. A união guarda a cor de cada peça; o material é um só por união, então peças de outro material (Neon, Metal) vão numa segunda união do mesmo componente. Só ficam soltos o Handle de uma Tool e o que precisa se mexer sozinho. Peças soltas deixam o jogo pesado: aumentam o tamanho ao publicar e o trabalho da física.
+7. **Revisão**: confira contra `craftBrief.qualityBar` do contexto. Armas: 28+ peças de construção (unidas no fim, no máximo 4 soltas além do Handle), 4+ cortadores, 2+ unions, 5+ cores, 2+ formas além de Block.
 
 Exemplos completos por etapas: `levelup-tools/references/espada-fogo-tool.json` (fantasia) e `katana-tool.json` (realista).
 
