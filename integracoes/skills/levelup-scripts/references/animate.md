@@ -12,7 +12,7 @@ Publique a animação no editor e use seu ID local ao mapa. Novas publicações 
 local humanoid = script.Parent:WaitForChild("Humanoid")
 local animator = humanoid:WaitForChild("Animator")
 local animacao = Instance.new("Animation")
-animacao.AnimationId = "rbxassetid://00000001" -- substitua pelo ID publicado
+animacao.AnimationId = "levelupid://000000001" -- substitua pelo ID publicado
 local faixa = animator:LoadAnimation(animacao)
 faixa.Priority = Enum.AnimationPriority.Action
 faixa.Looped = false
