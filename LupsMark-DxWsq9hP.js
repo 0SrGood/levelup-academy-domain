@@ -1,0 +1,1 @@
+import{E as e,qi as t}from"./index-C8cX50j9.js";var n=t();function r({size:t=15}){return(0,n.jsx)(`svg`,{width:t,height:t,viewBox:`0 0 512 512`,"aria-hidden":`true`,children:(0,n.jsx)(`path`,{fill:e.color,d:e.iconPath})})}export{r as t};
