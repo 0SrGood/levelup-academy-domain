@@ -7,6 +7,14 @@ description: Gerar a textura de acessórios do Studio Up no estilo low poly da L
 
 Use sempre que criar ou refazer um acessório. A textura é o último passo da resposta.
 
+## Imagem de referência e molde UV
+
+Uma foto de óculos, cabelo ou chapéu não é um atlas UV e não deve ser esticada sobre o PNG das seis vistas. O molde UV pertence à malha atual: baixe o molde, pinte suas ilhas e mantenha a proporção e disposição ao importar. Voltar às peças e refazer a malha pode mudar os UVs; não reaplique o molde antigo sem conferir.
+
+Para uma imagem comum, o editor oferece Projetar imagem: escolher frente/costas/lado/cima/baixo, ajustar tamanho e deslocamento, gerar prévia no 3D e só depois Aplicar projeção. A projeção usa as coordenadas da malha e suas ilhas UV reais, preservando as outras vistas. PNG transparente e vista reta facilitam o alinhamento. Uma foto em perspectiva não recupera a geometria nem os lados ocultos; não prometa uma textura completa perfeita a partir de uma única foto. Outras vistas precisam de imagens próprias ou pintura no 3D.
+
+Oficina: criações guardadas não têm limite de dez por jogo. O limite é de dez acessórios vestidos simultaneamente por Rig; outros personagens têm seus próprios slots. Os limites do catálogo continuam separados.
+
 ## O estilo
 
 Como os modelos low poly de árvore e montanha: cada peça tem uma cor forte; **em cima ela fica mais clara e mais saturada, embaixo mais escura**. As faces viradas para cima e para a frente recebem luz; as viradas para baixo ficam na sombra. Nada de cinza sem graça: escolha cores vivas.

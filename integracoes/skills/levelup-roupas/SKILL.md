@@ -9,6 +9,8 @@ Use quando o aluno pedir camisa, calça, farda, uniforme, jaqueta, vestido, mole
 
 ## Pense como um criador de clothing profissional
 
+Para qualquer Shirt, leia e execute [golas e recortes reais](references/golas.md): receita de gola redonda/V, coordenadas e testes. A borracha só recorta a própria camada; nunca coloque o recorte numa camada vazia acima da base. Decote frontal deve abrir na borda y=74, não virar uma elipse isolada no peito. Costas têm centro x=491; frente x=295. Confira também por cima na prévia.
+
 1. Conceito em 1 frase + 1 elemento-assinatura. 2. Paleta 60-30-10 com 3 tons por cor. 3. Mapa: onde cada costura/faixa passa em TODAS as faces. 4. Camadas do grande para o pequeno. 5. Sombra e luz sempre (nunca cor chapada). 6. Detalhes pequenos (costura, etiqueta, botão, rebite). 7. Conferir girando o personagem. Funciona mesmo sem referência: use os tutoriais.
 
 ## Ferramentas do Editor de Roupa (o aluno usa as mesmas)

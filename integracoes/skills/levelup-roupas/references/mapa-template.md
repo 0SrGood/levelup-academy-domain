@@ -30,7 +30,7 @@ Shirt: tronco + braços. Pants: tronco (cintura/quadril) + pernas, nas mesmas fa
 ## Como as faces se encostam (para as costuras continuarem)
 
 - Fileira do tronco, da esquerda para a direita: direita → frente → esquerda → costas, e a borda direita das costas volta para a borda esquerda de `torso.right`. Uma faixa horizontal em y=150 deve existir nas quatro faces na mesma altura.
-- `torso.up`: a borda de BAIXO encosta no topo da frente; a de cima encosta no topo das costas. A gola fica no centro (x 263–327) e desce para a frente.
+- `torso.up`: a borda de BAIXO encosta no topo da frente; a de cima encosta no topo das costas. A abertura do pescoço fica no centro, não na borda de cima do molde; use a receita de golas.md. A frente tem centro x=295 e as costas x=491. Recorte cada face na sua própria perspectiva.
 - `torso.down`: a borda de cima encosta na base da frente.
 - Membro direito (x 19–281): dentro → costas → fora → frente, e a frente volta para "dentro". Membro esquerdo (x 308–570): frente → fora → costas → dentro.
 - `*.up` fica acima da frente do membro; `*.down` abaixo da frente.
