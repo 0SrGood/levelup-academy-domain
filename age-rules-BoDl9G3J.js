@@ -1,0 +1,1 @@
+var e={rapido:`menos de 9 anos`,crianca:`9 a 12 anos`,jovem:`13 a 17 anos`,adulto:`18 anos ou mais`},t=e=>{let t=[...e].sort((e,t)=>e-t);return t[t.length>>1]??0};export{t as n,e as t};
