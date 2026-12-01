@@ -23,7 +23,7 @@ Antes de criar Script, LocalScript, RemoteEvent ou RemoteFunction, leia [cliente
 
 ## Salvar progresso (DataStoreService)
 
-DataStoreService existe e salva de verdade no servidor da Level Up: GetDataStore, GetAsync, SetAsync, UpdateAsync, IncrementAsync e RemoveAsync, só em Script. Para moedas, fases, checkpoints e compras salvas, leia [salvar progresso](references/datastore.md): quando funciona (jogo publicado, Acesso à API ligado, conta de jogador), limites, o que não existe (OrderedDataStore, BindToClose) e uma receita com pcall que carrega no PlayerAdded e salva no PlayerRemoving.
+DataStoreService existe e salva de verdade no servidor da Level Up: GetDataStore, GetAsync, SetAsync, UpdateAsync, IncrementAsync e RemoveAsync, só em Script. Para placar global use GetOrderedDataStore e GetSortedAsync (só números inteiros). Para moedas, fases, checkpoints e compras salvas, leia [salvar progresso](references/datastore.md): quando funciona (jogo publicado, Acesso à API ligado, conta de jogador), limites, o que não existe (BindToClose, MemoryStoreService) e uma receita com pcall que carrega no PlayerAdded e salva no PlayerRemoving.
 
 ## Animações de propriedades
 

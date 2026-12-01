@@ -20,7 +20,39 @@ O Studio Level Up tem `DataStoreService` de verdade. Os dados ficam guardados no
 | `ds:IncrementAsync(chave, n)` | Soma `n` a um número guardado. |
 | `ds:RemoveAsync(chave)` | Apaga e devolve o valor antigo. |
 
-Não existem aqui: `OrderedDataStore` (`GetOrderedDataStore`), `GetRequestBudgetForRequestType`, `ListKeysAsync`, versões (`ListVersionsAsync`), `MemoryStoreService` e `game:BindToClose`. Não use essas funções.
+Não existem aqui: `GetRequestBudgetForRequestType`, `ListKeysAsync`, versões (`ListVersionsAsync`), `MemoryStoreService` e `game:BindToClose`. Não use essas funções.
+
+## Tabela global (placar de todos os jogadores)
+
+`DataStoreService:GetOrderedDataStore(nome)` guarda **só números inteiros** e lê em ordem, como um placar global (os mais ricos, os que chegaram mais longe):
+
+| Função | O que faz |
+|---|---|
+| `ods:SetAsync(chave, numero)` / `IncrementAsync` / `UpdateAsync` / `GetAsync` / `RemoveAsync` | Igual ao DataStore, mas o valor é sempre um número inteiro. |
+| `ods:GetSortedAsync(crescente, tamanho, minimo?, maximo?)` | Devolve páginas em ordem (`false` = do maior para o menor). Tamanho de 1 a 100; lê até a posição 1000. |
+| `paginas:GetCurrentPage()` | Lista de `{key = chave, value = numero}`. |
+| `paginas.IsFinished` / `paginas:AdvanceToNextPageAsync()` | Se acabou / vai para a próxima página. |
+
+A mesma página pedida de novo em 30 segundos volta guardada no aparelho. Atualize o placar no máximo a cada 60 segundos, nunca dentro de um laço rápido.
+
+```lua
+local Players = game:GetService("Players")
+local placar = game:GetService("DataStoreService"):GetOrderedDataStore("MaisMoedas")
+-- ao sair, grava as moedas de cada um (a chave é o UserId)
+Players.PlayerRemoving:Connect(function(player)
+	if player.UserId > 0 then pcall(function() placar:SetAsync(tostring(player.UserId), player.leaderstats.Moedas.Value) end) end
+end)
+-- a cada 60 s, lê os 10 primeiros
+task.spawn(function()
+	while true do
+		local ok, paginas = pcall(function() return placar:GetSortedAsync(false, 10) end)
+		if ok then
+			for posicao, item in ipairs(paginas:GetCurrentPage()) do print(posicao, item.key, item.value) end
+		end
+		task.wait(60)
+	end
+end)
+```
 
 ## Limites
 
