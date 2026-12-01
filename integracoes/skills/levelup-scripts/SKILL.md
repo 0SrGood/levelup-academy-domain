@@ -19,6 +19,10 @@ IDs de animação publicados neste editor pertencem ao mapa. Preserve o código 
 
 Antes de criar Script, LocalScript, RemoteEvent ou RemoteFunction, leia [cliente e servidor](references/cliente-servidor.md): onde cada script roda (LocalScript num NPC não roda; use Script), lado certo de FireServer/OnServerEvent, fila do RemoteEvent, LocalPlayer só no cliente e cliques/teclado só em LocalScript. Personagem próprio: Model StarterCharacter em StarterPlayer (Humanoid, HumanoidRootPart e acessórios soldados com WeldConstraint).
 
+## Salvar progresso (DataStoreService)
+
+DataStoreService existe e salva de verdade no servidor da Level Up: GetDataStore, GetAsync, SetAsync, UpdateAsync, IncrementAsync e RemoveAsync, só em Script. Para moedas, fases, checkpoints e compras salvas, leia [salvar progresso](references/datastore.md): quando funciona (jogo publicado, Acesso à API ligado, conta de jogador), limites, o que não existe (OrderedDataStore, BindToClose) e uma receita com pcall que carrega no PlayerAdded e salva no PlayerRemoving.
+
 ## Animações de propriedades
 
 Para movimentos do personagem e AnimationTrack, leia [o guia do Animate](references/animate.md). O jogador R15 já recebe os movimentos padrão em Jogar. Não criar um segundo controlador por Heartbeat; use faixas Action para ações temporárias e preserve o Animate do aluno.
