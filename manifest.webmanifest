@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Level Up",
   "short_name": "Level Up",
-  "description": "Sua plataforma de aulas de criação de jogos no Roblox Studio.",
+  "description": "Jogue e crie jogos na Level Up.",
   "lang": "pt-BR",
   "dir": "ltr",
   "start_url": "./?source=pwa",
