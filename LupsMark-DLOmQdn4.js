@@ -1,0 +1,1 @@
+import{et as e,va as t}from"./index-DilM8teu.js";var n=t();function r({size:t=15}){return(0,n.jsx)(`svg`,{width:t,height:t,viewBox:`0 0 512 512`,"aria-hidden":`true`,children:(0,n.jsx)(`path`,{fill:e.color,d:e.iconPath})})}export{r as t};
