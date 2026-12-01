@@ -5,6 +5,8 @@ description: Criar e ajustar scripts Luau de jogos no Studio Level Up usando as 
 
 # Scripts no Studio Level Up
 
+Morte e queda física do jogador: siga [ragdoll e limite real](references/ragdoll.md). Desligue no Humanoid do StarterCharacter; não gere loops por osso nem prometa suporte a qualquer NPC.
+
 Leia scripts e hierarquia existentes apenas quando houver acesso permitido. Se o código aparecer oculto por permissões, não o sobrescreva nem tente contornar a restrição. Peça para o usuário liberar Acesso a scripts quando necessário.
 
 Use `create` de Script, LocalScript ou ModuleScript, ou `update` no ID existente; o código fica em `props.Source`. Escolha o contexto certo de execução e referências que existam após a sequência de operações. Para objetos novos, use refs no arquivo e nomes/caminhos coerentes no código Luau.
