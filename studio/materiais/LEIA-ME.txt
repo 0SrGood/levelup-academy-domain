@@ -1,0 +1,22 @@
+Texturas dos materiais do Studio Up (06/12/2026)
+
+Fonte: ambientCG (https://ambientcg.com), licença CC0 1.0 (domínio público: pode usar, mudar e vender sem pedir nem citar).
+Nenhuma imagem vem do catálogo da Roblox.
+
+Cada material tem: <Material>-512.webp / -256.webp (detalhe em cinza; a cor da peça tinge)
+e, quando tem relevo, <Material>-n512.webp / -n256.webp (normal).
+Geradas dos pacotes 1K-JPG: cor -> cinza com média 0,8; NormalGL -> WebP.
+
+Wood         Wood099
+WoodPlanks   WoodFloor043
+Brick        Bricks105
+Grass        Grass004
+Concrete     Concrete034
+Sand         Ground054
+Slate        Rock030
+Granite      Granite002A
+Marble       Marble012
+DiamondPlate DiamondPlate008A
+Metal        Metal009
+Fabric       Fabric084
+Ice          Ice003

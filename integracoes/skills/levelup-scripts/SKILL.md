@@ -48,3 +48,5 @@ Leia [consultas espaciais](references/consultas-espaciais.md) antes de criar det
 Leia [edição, colagem e análise](references/editor-scripts.md) ao orientar a correção de código. A análise de sintaxe usa o compilador Luau sem executar a resposta. Os avisos de nomes/inicialização são básicos, não um analisador completo de tipos. Nunca substituir testes em Jogar por uma mensagem de sintaxe válida.
 
 Para câmera ou ScrollingFrame: [Câmera e rolagem](references/camera-rolagem.md), com receitas reais de LocalScript.
+
+Para Decal, Texture, MaterialService/MaterialVariant ou a foto do avatar (Players:GetUserThumbnailAsync), leia [imagens e materiais](references/imagens-e-materiais.md): propriedades, exemplos e limites reais (NormalMap ainda não desenha; no Leve o material personalizado mostra só a cor).

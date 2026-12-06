@@ -5,7 +5,15 @@ description: Gerar a textura de acessórios do Studio Up no estilo low poly da L
 
 # Textura de acessórios: degradê saturado com sombra
 
-Use sempre que criar ou refazer um acessório. A textura é o último passo da resposta.
+Use ao criar ou refazer um acessório com peças sem textura. A textura é o último passo da resposta nesse caso.
+
+## Acessório importado com textura
+
+Se a MeshPart já tem MeshData e TextureData, preserve a imagem, seus UVs, transparência, cor e transformações. Não solicite accessory_texture nem recrie um atlas de seis vistas sobre esse importado. A aba Textura reconhece a imagem automaticamente; em acessórios com vários materiais, escolha a peça no seletor de textura. Abrir a aba não deve modificar o projeto.
+
+Para desenhar fora do editor, baixe o molde UV original: mantenha a proporção da imagem e a posição das ilhas. O importador de acessórios preserva os pixels em PNG, até 4096 pixels por lado; imagens maiores são recusadas em vez de redimensionadas silenciosamente. Esse limite de edição não substitui os limites próprios do catálogo. O atlas original pode ter qualquer proporção e não precisa ter seis vistas.
+
+Projetar imagem é uma ferramenta do atlas de seis vistas preparado pelo editor; não proponha essa projeção para um UV original arbitrário. Pintura 3D e pintura/importação do PNG mantêm o mapeamento original. Um importado com uma única malha visível e textura pode ser publicado diretamente no catálogo, sem LevelUpBaked e sem preparar seis vistas. O envio mantém MeshData/UVs e tamanho da peça; eventuais tintas, fundo e opacidade do material são incorporados somente à cópia PNG enviada, preservando o projeto. Várias malhas visíveis não podem ser publicadas como se fossem apenas a primeira; exigem consolidação apropriada. Os limites de triângulos, PNG, preço e moderação continuam valendo.
 
 ## Imagem de referência e molde UV
 
