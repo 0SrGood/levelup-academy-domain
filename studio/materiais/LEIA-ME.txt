@@ -20,3 +20,6 @@ DiamondPlate DiamondPlate008A
 Metal        Metal009
 Fabric       Fabric084
 Ice          Ice003
+Plaster      Plaster003        (07/12/2026)
+Pebble       Gravel023         (07/12/2026)
+Cobblestone  PavingStones119   (07/12/2026)
