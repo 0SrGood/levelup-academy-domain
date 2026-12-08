@@ -6,7 +6,7 @@ O Studio Level Up tem `DataStoreService` de verdade. Os dados ficam guardados no
 
 - Só em **Script** (servidor). Em LocalScript dá erro; peça ao servidor com RemoteEvent/RemoteFunction.
 - O jogo precisa estar **publicado** e com **Acesso à API ligado** (Arquivo → Configurações da experiência → Segurança).
-- O jogador precisa estar com a **conta de jogador** conectada. Visitante (UserId -1) não salva.
+- O jogador precisa estar com a **conta de jogador** conectada. Visitante (UserId -1) não salva na nuvem; no [Instant Play](instant-play.md) salva no aparelho.
 - No Studio, quem criou o jogo pode testar em Jogar depois de publicar. Sem publicar, as chamadas dão erro com o motivo. Por isso, **toda chamada vai dentro de `pcall`** e o jogo continua sem salvar.
 
 ## O que existe
