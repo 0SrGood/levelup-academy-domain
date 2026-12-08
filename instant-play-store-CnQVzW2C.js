@@ -1,0 +1,1 @@
+import{t as e}from"./InstantPlay-_DIckoUf.js";export{e as LocalData};
