@@ -88,7 +88,15 @@ Não inventar Lighting:GetSunDirection, LightingChanged, SetMinutesAfterMidnight
 - https://create.roblox.com/docs/environment/post-processing-effects
 - https://create.roblox.com/docs/reference/engine/enums/LightingStyle
 
-### Orçamento do céu e pós-processamento
+## Soft e Realistic
+
+LightingStyle é o estilo visual; qualidade gráfica é o orçamento do aparelho. Soft distribui a luz ambiente com uma contribuição suave e uniforme das luminárias, reduz o contraste das sombras do sol e desliga os mapas de sombra das luzes locais. Ele ainda respeita teto, paredes, Ambient e GlobalShadows: não significa emitir luz em todas as peças. Realistic usa luz mais direcional, contraste de sombras maior e mapas de sombra para o conjunto limitado de luzes locais móveis próximas, quando a qualidade permite. A iluminação das luminárias estáticas permanece na grade compartilhada, com oclusão aproximada; não prometer sombras por luz em resolução arbitrária nem igualdade ao renderizador da Roblox.
+
+Os estilos usam as mesmas propriedades Ambient, OutdoorAmbient, Brightness, ExposureCompensation e ShadowSoftness do mapa. Não aumentar ExposureCompensation só para disfarçar uma luz ausente, nem forçar qualidade Alta ao trocar o estilo. Leve mantém os limites de sombras e pós-processamento do aparelho. Mudanças de estilo atualizam uniformes compartilhados; não recriar a grade por quadro.
+
+Decal e Texture recebem luz da cena. SurfaceGui deve usar LightInfluence=1 para acompanhar a parede; 0 é uma escolha de painel luminoso. AlwaysOnTop=true permanece independente da luz do ambiente. Não clarear a textura para compensar uma sala escura.
+
+## Orçamento do céu e pós-processamento
 
 Skyboxes e imagens de sol/lua personalizadas carregam somente em Alta no computador. São no máximo oito imagens retidas, reduzidas para 512×512, com até 8 MB por arquivo de origem. Trocas cancelam carregamentos anteriores; bitmaps e texturas saem ao rebaixar a qualidade ou fechar. Leve/celular mantém a hora e atmosfera simplificadas.
 

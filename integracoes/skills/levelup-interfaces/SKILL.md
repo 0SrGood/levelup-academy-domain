@@ -35,3 +35,5 @@ Botões devem ter ação compreensível. Para comportamento, crie LocalScript ap
 Devolva operações com resumo do estilo, hierarquia e como testar no editor e em Jogar. Não entregue botões que só parecem funcionar: use um LocalScript permitido ou informe que é uma prévia visual. A permissão Interfaces não libera automaticamente scripts ou publicação online.
 
 Contornos e FontFace seguem o contrato de [base técnica](references/base-tecnica.md): pontos decimais, primeiro UIStroke por modo, Style/Weight e famílias locais compatíveis.
+
+Placas de SurfaceGui devem seguir [iluminação de placas](references/iluminacao-placas.md): LightInfluence=1 para receber luz e sombras, 0 somente quando a imagem deve permanecer luminosa. Não ilumine artificialmente todos os cartazes para compensar uma sala escura.
