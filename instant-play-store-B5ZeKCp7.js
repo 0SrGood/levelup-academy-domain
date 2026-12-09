@@ -1,0 +1,1 @@
+import{t as e}from"./InstantPlay-Ci3o-Cbi.js";export{e as LocalData};

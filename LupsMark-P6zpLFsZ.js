@@ -1,0 +1,1 @@
+import{Aa as e,it as t}from"./index-Vk4BRcKj.js";var n=e();function r({size:e=15}){return(0,n.jsx)(`svg`,{width:e,height:e,viewBox:`0 0 512 512`,"aria-hidden":`true`,children:(0,n.jsx)(`path`,{fill:t.color,d:t.iconPath})})}export{r as t};
