@@ -1,0 +1,1 @@
+import{t as e}from"./InstantPlay-CnvUOY-2.js";export{e as LocalData};
