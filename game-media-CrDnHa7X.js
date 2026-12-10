@@ -1,0 +1,1 @@
+var e=!1,t=t=>{e=t},n=()=>e,r=e=>typeof e==`string`?e.trim().match(/^\/api\/media\/([a-f0-9-]{36})$/)?.[1]??null:null;export{r as n,t as r,n as t};
