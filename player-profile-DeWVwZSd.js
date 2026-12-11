@@ -1,0 +1,1 @@
+var e=e=>Number.isSafeInteger(e)&&e>0?`#/jogador/`+e:null,t=e=>/^[A-Za-z0-9_]{3,20}$/.test(e)?`#/jogador/@`+e:null;function n(t){let n=/^#\/jogador\/([1-9]\d*)$/.exec(t)?.[1];if(n)return e(Number(n))?{userId:Number(n)}:null;let r=/^#\/jogador\/@?([A-Za-z0-9_]{3,20})$/.exec(t)?.[1];return r?{nickname:r}:null}export{n,e as r,t};
